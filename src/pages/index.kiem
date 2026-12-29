@@ -1,0 +1,7 @@
+<Site canonical="https://sideb.example/" title="New vinyl" summary="Six independent vinyl releases selected in Ghent. Browse ambient, jazz and house records.">
+  <div class="banner">
+    <h1>Fresh wax<span>.</span></h1>
+    <p>Six staff picks.<br>From Ghent, with love.</p>
+  </div>
+  <Shelf data-bind-filters="filters" data-bind-selection="selection" />
+</Site>

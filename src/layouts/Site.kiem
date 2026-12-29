@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ props.title }} · Side B</title>
+    <meta name="description" data-bind-content="props.summary">
+    <link data-if="props.canonical" rel="canonical" data-bind-href="props.canonical">
+    <meta data-if="props.canonical" property="og:url" data-bind-content="props.canonical">
+    <meta property="og:title" data-bind-content="props.title">
+    <meta property="og:description" data-bind-content="props.summary">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://sideb.example/canal.svg">
+    <link rel="icon" type="image/svg+xml" href="/mark.svg">
+    <link rel="stylesheet" href="/style.css">
+    <slot name="head" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="frame">
+      <a href="/" class="brand"><img src="/mark.svg" alt="" width="34" height="34">Side B</a>
+      <nav aria-label="Main"><a href="/">Records</a><a href="/bag/">Bag ↗</a></nav>
+    </header>
+    <main id="main" class="frame"><slot /></main>
+    <footer class="frame">
+      <span>Side B &nbsp; / &nbsp; Fictional record shop</span>
+      <a href="https://kiem.build/">Made with Kiem ↗</a>
+    </footer>
+  </body>
+</html>

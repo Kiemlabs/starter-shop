@@ -1,0 +1,19 @@
+<section class="shelf">
+  <nav aria-label="Filter by genre">
+    <a data-each="filter of props.filters" data-bind-href="filter.url" data-bind-aria-current="filter.current">{{ filter.name }}</a>
+  </nav>
+  <div class="grid">
+    <article data-each="record of props.selection">
+      <a data-bind-href="record.url">
+        <img data-bind-src="record.image" width="400" height="400" alt="">
+        <h2>{{ record.album }}</h2>
+      </a>
+      <p>{{ record.artist }} · {{ record.genre }}</p>
+      <form method="post" action="/bag/">
+        <input type="hidden" name="id" data-bind-value="record.id">
+        <strong>{{ record.price }}</strong>
+        <button type="submit" name="action" value="add" data-bind-aria-label="record.add">+ Add to bag</button>
+      </form>
+    </article>
+  </div>
+</section>

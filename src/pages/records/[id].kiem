@@ -1,0 +1,15 @@
+<Site data-bind-canonical="canonical" data-bind-title="record.album" data-bind-summary="record.notes">
+  <article class="detail">
+    <img data-bind-src="record.image" width="400" height="400" alt="">
+    <div>
+      <a href="/">← All records</a>
+      <h1>{{ record.album }}</h1>
+      <strong>{{ record.artist }} · {{ record.genre }} · 12″</strong>
+      <p>{{ record.notes }}</p>
+      <form method="post" action="/bag/">
+        <input type="hidden" name="id" data-bind-value="record.id">
+        <button class="button" type="submit" name="action" value="add">Add to bag · {{ record.price }}</button>
+      </form>
+    </div>
+  </article>
+</Site>

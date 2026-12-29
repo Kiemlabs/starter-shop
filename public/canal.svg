@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs><pattern id="stripes" width="36" height="18" patternUnits="userSpaceOnUse"><path d="M0 0h36v8H0z" fill="#9cddff"/></pattern></defs>
+  <rect width="400" height="400" fill="#223f5b"/>
+  <g transform="translate(0 45)">
+  <path d="M-20 55q90 -100 180 0t180 0t180 0" fill="none" stroke="#ea5d37" stroke-width="14"/>
+  <path d="M-20 82q90 -100 180 0t180 0t180 0" fill="none" stroke="#9cddff" stroke-width="14"/>
+  <path d="M-20 109q90 -100 180 0t180 0t180 0" fill="none" stroke="#ea5d37" stroke-width="14"/>
+  <path d="M-20 136q90 -100 180 0t180 0t180 0" fill="none" stroke="#9cddff" stroke-width="14"/>
+  <path d="M-20 163q90 -100 180 0t180 0t180 0" fill="none" stroke="#ea5d37" stroke-width="14"/>
+  <path d="M-20 190q90 -100 180 0t180 0t180 0" fill="none" stroke="#9cddff" stroke-width="14"/>
+  <path d="M-20 217q90 -100 180 0t180 0t180 0" fill="none" stroke="#ea5d37" stroke-width="14"/>
+  <path d="M-20 244q90 -100 180 0t180 0t180 0" fill="none" stroke="#9cddff" stroke-width="14"/>
+  <path d="M-20 271q90 -100 180 0t180 0t180 0" fill="none" stroke="#ea5d37" stroke-width="14"/>
+  <path d="M-20 298q90 -100 180 0t180 0t180 0" fill="none" stroke="#9cddff" stroke-width="14"/>
+  <path d="M-20 325q90 -100 180 0t180 0t180 0" fill="none" stroke="#ea5d37" stroke-width="14"/>
+  </g>
+  <path d="M12 12h72v24H12Z" fill="#fbf8ef"/>
+  <text x="20" y="29" font-family="monospace" font-size="15" font-weight="bold" fill="#181818">SB—001</text>
+</svg>

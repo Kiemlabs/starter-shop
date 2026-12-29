@@ -1,0 +1,21 @@
+{
+  "name": "starter-shop",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "kiem dev",
+    "build": "kiem build",
+    "check": "kiem check",
+    "preview": "kiem preview",
+    "kiem": "kiem",
+    "start": "node dist/server.mjs",
+    "test": "npm run check -- --links --seo --deny-warnings --max-js 0 && npm run build && node tests/site.mjs"
+  },
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "devDependencies": {
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.8"
+  }
+}

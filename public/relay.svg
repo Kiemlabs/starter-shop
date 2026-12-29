@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs><pattern id="stripes" width="36" height="18" patternUnits="userSpaceOnUse"><path d="M0 0h36v8H0z" fill="#141417"/></pattern></defs>
+  <rect width="400" height="400" fill="#d5ec83"/>
+  <g>
+  <path fill="#141417" d="M0 30h65l75 48H0Z"/>
+  <path fill="#e85237" d="M0 87h130l75 48H0Z"/>
+  <path fill="#141417" d="M0 144h195l75 48H0Z"/>
+  <path fill="#e85237" d="M0 201h260l75 48H0Z"/>
+  <path fill="#141417" d="M0 258h325l75 48H0Z"/>
+  <path fill="#e85237" d="M0 315h390l75 48H0Z"/>
+  </g>
+  <path d="M12 12h72v24H12Z" fill="#fbf8ef"/>
+  <text x="20" y="29" font-family="monospace" font-size="15" font-weight="bold" fill="#181818">SB—005</text>
+</svg>

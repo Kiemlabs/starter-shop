@@ -1,0 +1,8 @@
+<Site canonical="" title="Page missing" summary="The requested page could not be found.">
+  <template slot="head"><meta name="robots" content="noindex"></template>
+  <section class="notice">
+    <p>404</p>
+    <h1>Page missing</h1>
+    <a class="button" href="/">Back to Side B</a>
+  </section>
+</Site>

@@ -1,0 +1,35 @@
+<Site canonical="" title="Your bag" summary="Review the records in your demo shopping bag.">
+  <template slot="head"><meta name="robots" content="noindex"></template>
+  <div class="banner">
+    <h1>Your bag<span>.</span></h1>
+  </div>
+  <section class="notice" data-if="empty">
+    <h2>Your bag is empty.</h2>
+    <p>Pick a record to get started. Enable cookies to keep your selection.</p>
+    <a href="/" class="button">Browse records ↗</a>
+  </section>
+  <div data-if="filled">
+    <article class="line" data-each="line of lines">
+      <img data-bind-src="line.image" width="100" height="100" alt="">
+      <div>
+        <h2><a data-bind-href="line.url">{{ line.album }}</a></h2>
+        <p>{{ line.price }} each</p>
+      </div>
+      <form method="post" action="/bag/">
+        <input type="hidden" name="id" data-bind-value="line.id">
+        <input type="number" min="1" max="9" name="count" data-bind-value="line.count" data-bind-aria-label="line.updateLabel" required>
+        <button type="submit" name="action" value="change">Update</button>
+        <button type="submit" name="action" value="remove" data-bind-aria-label="line.removeLabel" formnovalidate>Remove</button>
+      </form>
+      <strong>{{ line.subtotal }}</strong>
+    </article>
+    <section class="checkout">
+      <h2>Total &nbsp; {{ total }}</h2>
+      <p>Demo only. Finish to clear your bag. No order or payment will be made.</p>
+      <form method="post" action="/bag/">
+        <button class="button" name="action" value="finish" type="submit">Finish demo ↗</button>
+      </form>
+      <a href="/">Keep browsing</a>
+    </section>
+  </div>
+</Site>

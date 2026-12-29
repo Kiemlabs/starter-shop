@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs><pattern id="stripes" width="36" height="18" patternUnits="userSpaceOnUse"><path d="M0 0h36v8H0z" fill="#f39dc9"/></pattern></defs>
+  <rect width="400" height="400" fill="#181728"/>
+  <g transform="translate(200 195)">
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(0)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(18)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(36)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(54)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(72)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(90)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(108)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(126)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(144)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(162)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(180)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(198)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(216)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(234)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(252)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(270)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(288)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(306)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(324)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  <ellipse cy="-84" rx="31" ry="76" transform="rotate(342)" stroke="#f39dc9" stroke-width="3" fill="none" />
+  </g>
+  <path d="M12 12h72v24H12Z" fill="#fbf8ef"/>
+  <text x="20" y="29" font-family="monospace" font-size="15" font-weight="bold" fill="#181818">SB—004</text>
+</svg>

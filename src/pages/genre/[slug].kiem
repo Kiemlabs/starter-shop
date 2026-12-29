@@ -1,0 +1,6 @@
+<Site data-bind-canonical="canonical" data-bind-title="title" data-bind-summary="summary">
+  <div class="banner">
+    <h1>{{ title }}<span>.</span></h1>
+  </div>
+  <Shelf data-bind-filters="filters" data-bind-selection="selection" />
+</Site>

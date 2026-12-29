@@ -1,0 +1,8 @@
+<Site canonical="" title="Demo complete" summary="You reached the end of the record shop demo.">
+  <template slot="head"><meta name="robots" content="noindex"></template>
+  <section class="notice">
+    <h1>That’s a wrap.</h1>
+    <p>Your bag has been emptied. This was a demo. No payment or order has been made.</p>
+    <a href="/" class="button">Back to records ↗</a>
+  </section>
+</Site>
