@@ -16,7 +16,7 @@
     "node": ">=22.18.0"
   },
   "devDependencies": {
-    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.9",
-    "@kiemlabs/node": "0.0.1-alpha.9"
+    "kiem": "npm:@kiemlabs/kiem@0.0.1-alpha.12",
+    "@kiemlabs/node": "0.0.1-alpha.12"
   }
 }
